@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Global Cancer Burden Forecasting with a Multilayer Perceptron"
+abstract: "A multilayer perceptron forecasts a global cancer burden index from World Bank indicators and is compared with naive and drift baselines."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/cancer-burden-mlp-forecasting"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - time-series
+  - forecasting
+  - tensorflow
